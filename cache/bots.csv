@@ -21,6 +21,11 @@ season,bot_id,team,dsfl_team,league,tier,position,archetype,status,name
 63,768,,TIJ,DSFL,100,Offensive Lineman,Mauler,Active,Maruchan Chicken
 63,760,BFB,,ISFL,2,Offensive Lineman,Mauler,Active,Jelly Roll
 63,759,BFB,,ISFL,2,Offensive Lineman,Mauler,Active,Tulsa King
+64,879,,LON,DSFL,100,Linebacker,Versatile LB,Active,Wedge Buster
+64,878,,LON,DSFL,100,Safety,Center Fielder,Active,Yoink Grabber
+64,877,,DAL,DSFL,50,Cornerback,Cover Corner - A,Active,Small Edd
+64,876,,DAL,DSFL,50,Defensive Tackle,Interior Rusher A,Active,Big Edd
+64,874,,LON,DSFL,51,Offensive Lineman,Mauler,Active,Ryan Jensen
 64,873,,KCC,DSFL,51,Offensive Lineman,Athletic Lineman,Active,Hank Hill's Clone
 64,872,,KCC,DSFL,51,Offensive Lineman,Athletic Lineman,Active,Jedrick Wills Jr
 64,870,,KCC,DSFL,100,Offensive Lineman,Athletic Lineman,Active,Alex Leatherwood
@@ -62,12 +67,9 @@ season,bot_id,team,dsfl_team,league,tier,position,archetype,status,name
 64,830,,NOR,DSFL,100,Cornerback,Cover Corner,Active,Hisoka Morow
 64,827,,LON,DSFL,50,Defensive Tackle,All Purpose - A,Active,Chris Hovan
 64,826,,LON,DSFL,50,Safety,Ball Hawk - B,Active,Antoine Winfield
-64,825,,LON,DSFL,100,Safety,Enforcer,Active,John Lynch
-64,824,,LON,DSFL,50,Linebacker,Coverage - B,Active,Derrick Brooks
 64,823,,LON,DSFL,50,Running Back,Fullback - B,Active,A Train
 64,822,,LON,DSFL,51,Offensive Lineman,Mauler,Active,Cody Mauch
 64,821,,LON,DSFL,51,Offensive Lineman,Mauler,Active,Davin Joseph
-64,820,,LON,DSFL,100,Offensive Lineman,Athletic Lineman,Active,Donald Penn
 64,819,,TIJ,DSFL,100,Linebacker,Versatile LB,Active,Maruchan Pork
 64,818,,TIJ,DSFL,100,Defensive Tackle,All-Purpose DT,Active,Maruchan Shrimp
 64,817,,TIJ,DSFL,51,Offensive Lineman,Mauler,Active,Maruchan Chili
